@@ -1,4 +1,4 @@
-# `Gesture` class.  
+# `Gesture` class   
 Handled internally. May be imported by `require ( "multitouch.gesture" )`  
 Stores and updates gesture-related data.  
 

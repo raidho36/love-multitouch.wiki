@@ -1,4 +1,4 @@
-# `Layer` class.  
+# `Layer` class    
 Referenced by `Multitouch.Layer`.  
 Acts as a hierarchy-supporting structure for individual hit test shapes.  
 
@@ -10,10 +10,10 @@ Returns: new `layer` object.
 Deletes object without producing garbage. Deletion is carried out recursively, so everything within the layer is also deleted. If `dontDeleteShapes` flag is set, deletion operation will not call `:delete ( )` on individual shapes, allowing to use them elsewhere. Alternatively, may be left alone for GC.  
 Returns: nothing.  
 - `:insert ( object, z )`  
-Inserts provided object (`layer` or [`shape`]()) at depth `z`.  
+Inserts provided object (`layer` or [`shape`](https://github.com/raidho36/love-multitouch/wiki/Shape)) at depth `z`.  
 Returns: nothing.  
 - `:remove ( object )`  
-Removes provided object (`layer` or [`shape`]()) from the layer.  
+Removes provided object (`layer` or [`shape`](https://github.com/raidho36/love-multitouch/wiki/Shape)) from the layer.  
 Returns: nothing.  
 - `:swapDepth ( objectA, objectB );   :swapDepth ( object, z )`  
 Swaps `objectA` and `objectB` depth-wise. If second argument is a number, sets specified `z` to `object`.  
@@ -30,8 +30,8 @@ Returns: `id` of group if hits, `nil` otherwise.
 
 ## Fields:  
 - `z`  
-Depth within parent [`layer`]() object.  
+Depth within parent layer object.  
 - `transform`  
-The [`transform`]() object used for geometrical transformations of this layer. Can not function without one.  
+The [`transform`](https://github.com/raidho36/love-multitouch/wiki/Transform) object used for geometrical transformations of this layer. Can not function without one.  
 - `children[ ]`  
 Array that stores references to all objects inserted into the layer, sorted by depth. 0th element contains array length.  

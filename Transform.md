@@ -1,4 +1,4 @@
-# `Transform` class.  
+# `Transform` class  
 Handled internally. May be imported by `require ( "multitouch.transform" )`  
 Used for 2d geometric transformations.  
 

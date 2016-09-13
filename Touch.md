@@ -1,16 +1,16 @@
-# `Touch` class.  
+# `Touch` class  
 Handled internally. May be imported by `require ( "multitouch.touch" )`  
 Stores touch-related data. Doesn't actually do anything.
 
 ## Methods:  
 - `.new ( x, y, dx, dy, pressure, taps, timer, held, pressed, released )`  
-Creates a new `touch` with specified parameters (optional, sensible defaults used if none provided).   
-Returns: new `touch` object.  
+Creates a new touch with specified parameters (optional, sensible defaults used if none provided).   
+Returns: new touch object.  
 - `:delete ( )`  
 Deletes object without producing garbage. Alternatively, may be left alone for GC.  
 Returns: nothing.  
 - `:set ( x, y, dx, dy, pressure, taps, timer, held, pressed, released )`  
-Sets `touch` to specified values (optional, old value is used if not provided).  
+Sets touch to specified values (optional, old value is used if not provided).  
 Returns: nothing.  
 
 ## Fields:
